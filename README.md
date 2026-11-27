@@ -4,7 +4,7 @@
 
 Team Third Lane Riders (Rukesh Patel, Bhaskar Jayaraman, Dr B Janardhan Reddy). 
 
-[Entry to the Cyberabad Moves Citizens Innovation Challenge 2026.](https://cyberabadmoves.in/innovation-challenge/).
+More Info: [Cyberabad Moves Citizens Innovation Challenge 2026.](https://cyberabadmoves.in/innovation-challenge/).
 
 Interactive website: https://quiteway.netlify.app/
 
