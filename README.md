@@ -1,12 +1,12 @@
 # Cyberabad Quietways: routes and replication kit
 
+**Winner, Cyberabad Moves Innovation Challenge**, held 26-28 November 2026 at T-Hub, Cyberabad. 
 Team Third Lane Riders (Rukesh Patel, Bhaskar Jayaraman, Dr B Janardhan Reddy). 
 
 [Entry to the Cyberabad Moves Citizens Innovation Challenge 2026.](https://cyberabadmoves.in/innovation-challenge/).
 
-**Winner, Cyberabad Moves Innovation Challenge**, held 26-28 November 2026 at T-Hub, Cyberabad. 
 
-Interactive map: https://quiteway.netlify.app/
+Interactive website: https://quiteway.netlify.app/
 
 **Status: desk-study proposal.** Routes come from OpenStreetMap data and a cost model. They have not been physically surveyed.
 
