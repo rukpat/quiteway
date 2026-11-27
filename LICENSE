@@ -1,0 +1,7 @@
+This repository has three licence files:
+
+- LICENSE-CODE: MIT, for the code in work/
+- LICENSE-RESULTS: CC BY 4.0, for our results, parameters, documentation and route files
+- OpenStreetMap data (data/roads.geojson and the OSM street geometry in the routes): (c) OpenStreetMap contributors, ODbL, https://www.openstreetmap.org/copyright
+
+See the Licences section of README.md.

@@ -1,0 +1,173 @@
+{
+ "purpose": "Everything needed to regenerate the Cyberabad Quietways routes from the OpenStreetMap extract.",
+ "osm_extract": {
+  "file": "data/roads.geojson",
+  "date": "2026-11-18",
+  "bbox": {
+   "south": 17.36,
+   "north": 17.56,
+   "west": 78.28,
+   "east": 78.46
+  },
+  "licence": "ODbL, (c) OpenStreetMap contributors"
+ },
+ "graph": {
+  "road_classes_kept": [
+   "cycleway",
+   "living_street",
+   "residential",
+   "unclassified",
+   "tertiary",
+   "secondary",
+   "primary",
+   "trunk"
+  ],
+  "quiet_street_classes": [
+   "cycleway",
+   "living_street",
+   "residential",
+   "unclassified"
+  ],
+  "main_road_classes": [
+   "tertiary",
+   "secondary",
+   "primary",
+   "trunk"
+  ],
+  "dropped": [
+   "access=private/no/military",
+   "bicycle=no/private",
+   "motorroad=yes",
+   "tunnel on quiet classes"
+  ],
+  "ways_in_scope": 49458,
+  "ways_removed": 6896,
+  "ways_used_approx": 42560
+ },
+ "cost_multiplier_per_metre": {
+  "cycleway": 0.6,
+  "living_street": 0.9,
+  "residential": 1.0,
+  "unclassified": 1.0,
+  "tertiary": 2.5,
+  "secondary": 6.0,
+  "primary": 10.0,
+  "trunk": 25.0
+ },
+ "cost_modifiers": {
+  "unpaved_surface": 1.4,
+  "against_oneway": 1.6,
+  "note": "unpaved: surface in unpaved/dirt/sand/ground/gravel"
+ },
+ "routing": "Dijkstra on the cost graph (route.py). Each end is snapped to the nearest node touching a quiet street (max 900 m); hub snapped within 1,200 m.",
+ "hub": {
+  "name": "Raidurg Metro / T-Hub",
+  "lon": 78.3772,
+  "lat": 17.4422
+ },
+ "ends": {
+  "N": {
+   "lon": 78.35,
+   "lat": 17.484,
+   "name": "Madinaguda (Miyapur side)"
+  },
+  "S": {
+   "lon": 78.378,
+   "lat": 17.402,
+   "name": "Manikonda"
+  },
+  "W": {
+   "lon": 78.304,
+   "lat": 17.456,
+   "name": "Gopanpally"
+  },
+  "E": {
+   "lon": 78.4084,
+   "lat": 17.4307,
+   "name": "Peddamma Gudi (Jubilee Hills edge)"
+  },
+  "NW": {
+   "lon": 78.3322,
+   "lat": 17.4873,
+   "name": "Chandanagar"
+  },
+  "SE": {
+   "lon": 78.412,
+   "lat": 17.404,
+   "name": "Tolichowki"
+  },
+  "NE": {
+   "lon": 78.4116,
+   "lat": 17.4851,
+   "name": "Kukatpally Metro"
+  },
+  "SW": {
+   "lon": 78.34,
+   "lat": 17.395,
+   "name": "Narsingi / Kokapet"
+  }
+ },
+ "corridors": {
+  "A": [
+   "N",
+   "S"
+  ],
+  "B": [
+   "W",
+   "E"
+  ],
+  "C": [
+   "NW",
+   "SE"
+  ],
+  "D": [
+   "NE",
+   "SW"
+  ],
+  "rule": "Each end routed to the hub; a corridor is the path from one end joined to the path from the opposite end."
+ },
+ "rings": {
+  "R1": {
+   "radius_m": 3500,
+   "waypoints": 10,
+   "rotation_deg": 10,
+   "hub_exclusion_m": 1500,
+   "radius_penalty_k": 3.0
+  },
+  "R2": {
+   "radius_m": 7000,
+   "waypoints": 16,
+   "rotation_deg": 10,
+   "hub_exclusion_m": 2500,
+   "radius_penalty_k": 3.0,
+   "skipped_bearings_deg": [
+    190,
+    275
+   ],
+   "extra_waypoints": "ORR HealthWay nodes at bearings 200,222,246,270 within 4.5-9.5 km of hub",
+   "healthway_cost_factor": 0.3
+  },
+  "note": "Phase 2 rings are indicative. Edges within the exclusion radius of the hub cost x60; edges away from the target radius are penalised. Source: rings_final.py"
+ },
+ "fix_types": {
+  "junction_fix": "main-road link under 60 m",
+  "protected_stretch": "60 m to under 400 m",
+  "protected_track": "400 m or more"
+ },
+ "pilot": "Best 3 km window along corridor C: highest quiet-street share, then fewest links (see README).",
+ "islands": "Quiet-street components (streets that join each other). 2,386 islands, 85% under 1 km; see island_stats.py.",
+ "headline_results": {
+  "quiet_km": 4777,
+  "main_road_km": 1227,
+  "ratio": "3.9:1",
+  "corridor_km": 87.6,
+  "links_total_corridors": 97,
+  "junction_fixes": 24,
+  "protected_stretches": 50,
+  "protected_tracks": 23,
+  "islands_joined_by_corridors": 39,
+  "islands_joined_km": 1280,
+  "R1_km": 41.1,
+  "R2_km": 93.1
+ }
+}

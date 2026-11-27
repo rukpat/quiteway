@@ -1,0 +1,238 @@
+route,seq,fix_type,road_class,length_m,osm_name,start_lat,start_lon
+A,2,stretch,tertiary,352,Nanne Estate Road,17.4855,78.34965
+A,4,junction,tertiary,12,,17.4799,78.35546
+A,6,junction,tertiary,35,Seshadri Marg,17.46971,78.36105
+A,8,stretch,primary,108,Gachibowli - Miyapur Highway,17.46394,78.36724
+A,9,track,tertiary,1976,Hitex Road,17.4649,78.36741
+A,10,junction,primary,33,HITEC City–Kondapur Main Road,17.45624,78.37712
+A,11,stretch,tertiary,137,Jubilee Enclave Road,17.456,78.37731
+A,13,junction,tertiary,50,Jubilee Enclave Road,17.4553,78.37263
+A,14,track,secondary,1832,HITEC City–Madhapur Road,17.45514,78.37219
+A,15,stretch,primary,147,HITEC City Road,17.44351,78.37711
+A,17,stretch,primary,289,,17.44132,78.37701
+A,18,stretch,secondary,259,Inorbit Mall Road,17.43925,78.37731
+A,19,track,tertiary,1456,Dallas centre road,17.4379,78.37927
+A,20,track,primary,483,Old Bombay Road,17.42553,78.37858
+A,21,stretch,secondary,134,Khajaguda Nanakramguda road,17.42276,78.38208
+A,23,stretch,secondary,218,Khajaguda Nanakramguda road,17.42052,78.37954
+A,25,stretch,secondary,166,Khajaguda Nanakramguda road,17.41897,78.37716
+A,26,stretch,tertiary,206,Hig chitrapuri road,17.41898,78.37561
+A,28,junction,tertiary,14,Lanco hills road,17.4128,78.37651
+A,30,junction,tertiary,60,Lanco Hills Rd,17.40695,78.37818
+B,2,junction,secondary,27,Nallagandla Road,17.473,78.30918
+B,4,stretch,secondary,94,Nallagandla Road,17.47275,78.30928
+B,6,stretch,tertiary,160,,17.47948,78.31102
+B,8,stretch,secondary,130,Old Bombay Road,17.48374,78.32036
+B,10,stretch,tertiary,162,,17.48402,78.33532
+B,12,stretch,tertiary,227,Gouthami Enclave,17.47678,78.34959
+B,14,junction,tertiary,5,Seshadri Marg,17.4698,78.35849
+B,16,stretch,primary,108,Gachibowli - Miyapur Highway,17.46394,78.36724
+B,17,track,tertiary,1976,Hitex Road,17.4649,78.36741
+B,18,junction,primary,33,HITEC City–Kondapur Main Road,17.45624,78.37712
+B,19,stretch,tertiary,137,Jubilee Enclave Road,17.456,78.37731
+B,21,junction,tertiary,50,Jubilee Enclave Road,17.4553,78.37263
+B,22,track,secondary,1832,HITEC City–Madhapur Road,17.45514,78.37219
+B,23,stretch,primary,147,HITEC City Road,17.44351,78.37711
+B,25,stretch,primary,333,,17.44132,78.37701
+B,26,track,tertiary,776,Huda Techno Enclave road,17.4409,78.37738
+B,28,stretch,secondary,104,Durgam Cheruvu Road,17.44078,78.38981
+B,29,junction,primary,13,Cyber Towers - Madhapur Main Road,17.44139,78.39008
+B,31,junction,tertiary,45,Ayyappa Society Main Road,17.44323,78.39175
+B,33,stretch,secondary,369,100 Feet Road,17.44398,78.39378
+B,35,stretch,secondary,78,100 Feet Road,17.43941,78.39873
+B,36,junction,primary,25,Jubilee Hills Road No 36,17.43886,78.39919
+B,38,stretch,secondary,116,Road No 10,17.43328,78.40786
+B,39,junction,primary,16,Jubilee Hills Road No 36,17.43259,78.40705
+B,40,stretch,secondary,125,Road no. 10,17.43246,78.40712
+C,2,stretch,tertiary,162,,17.48402,78.33532
+C,4,stretch,tertiary,227,Gouthami Enclave,17.47678,78.34959
+C,6,junction,tertiary,5,Seshadri Marg,17.4698,78.35849
+C,8,stretch,primary,108,Gachibowli - Miyapur Highway,17.46394,78.36724
+C,9,track,tertiary,1976,Hitex Road,17.4649,78.36741
+C,10,junction,primary,33,HITEC City–Kondapur Main Road,17.45624,78.37712
+C,11,stretch,tertiary,137,Jubilee Enclave Road,17.456,78.37731
+C,13,junction,tertiary,50,Jubilee Enclave Road,17.4553,78.37263
+C,14,track,secondary,1832,HITEC City–Madhapur Road,17.45514,78.37219
+C,15,stretch,primary,147,HITEC City Road,17.44351,78.37711
+C,17,stretch,primary,333,,17.44132,78.37701
+C,18,track,tertiary,776,Huda Techno Enclave road,17.4409,78.37738
+C,20,stretch,secondary,86,Durgam Cheruvu Road,17.44078,78.38981
+C,21,stretch,primary,187,Cyber Towers - Madhapur Main Road,17.44123,78.39006
+C,23,stretch,tertiary,278,kavuri hills road,17.43855,78.39079
+C,25,stretch,tertiary,140,kavuri hills road,17.43761,78.39533
+C,27,track,tertiary,612,Road No. 44,17.4363,78.39707
+C,29,track,tertiary,796,Road number 56,17.43043,78.40372
+C,30,stretch,secondary,122,Road Number 45,17.42583,78.40805
+C,32,stretch,secondary,331,Road No 1,17.42349,78.41241
+C,34,track,secondary,416,Road No 1,17.4212,78.41081
+C,35,track,tertiary,466,Road Number 3,17.41831,78.41317
+D,2,junction,tertiary,6,,17.48556,78.41309
+D,4,stretch,trunk,228,Kukkatpally Main Road - Mumbai Highway,17.47689,78.422
+D,5,junction,primary,19,Balanagar - Moosapet Y Junction Road,17.47558,78.42364
+D,6,stretch,trunk,207,Moosapet Road - Mumbai Highway,17.47551,78.42347
+D,8,track,tertiary,1110,Green Hills Road,17.46941,78.41808
+D,10,track,tertiary,559,Green Hills Road,17.46999,78.40643
+D,12,track,tertiary,817,,17.4667,78.39852
+D,14,junction,secondary,33,,17.45973,78.3971
+D,16,stretch,tertiary,181,Madhapur - Borabanda Road,17.45134,78.39837
+D,17,stretch,secondary,281,100 Feet Road,17.4515,78.39668
+D,19,junction,tertiary,26,Ayyappa Society Main Road,17.44484,78.39233
+D,21,junction,primary,13,Cyber Towers - Madhapur Main Road,17.44138,78.3902
+D,22,stretch,secondary,104,Durgam Cheruvu Road,17.44139,78.39008
+D,24,track,tertiary,776,Huda Techno Enclave road,17.4417,78.38345
+D,25,stretch,primary,333,,17.4409,78.37738
+D,27,stretch,primary,289,,17.44132,78.37701
+D,28,stretch,secondary,259,Inorbit Mall Road,17.43925,78.37731
+D,29,track,tertiary,1246,Dallas centre road,17.4379,78.37927
+D,30,track,primary,407,Hi Tech City Main Road,17.42987,78.37525
+D,31,track,tertiary,1419,,17.43044,78.37303
+D,32,stretch,secondary,148,Khajaguda Nanakramguda road,17.41857,78.37169
+D,34,stretch,secondary,91,Khajaguda Nanakramguda road,17.418,78.36943
+D,36,stretch,secondary,110,Khajaguda Nanakramguda road,17.41786,78.36857
+D,38,junction,secondary,11,Khajaguda Nanakramguda road,17.41783,78.36409
+D,39,track,tertiary,487,,17.41782,78.36399
+D,41,stretch,secondary,65,Khajaguda Nanakramguda road,17.41824,78.35949
+D,42,stretch,tertiary,154,,17.41841,78.3589
+D,43,junction,secondary,51,Narsing Nanakramkuda Service Road,17.4182,78.35753
+D,45,stretch,secondary,226,ISB Road,17.40784,78.33016
+D,46,track,tertiary,633,Golden Mile Extention road,17.40639,78.33047
+R1,1,track,tertiary,436,Hitec - Kukatpally Main Road,17.472,78.38249
+R1,2,stretch,secondary,80,Hitec - Kukatpally Main Road,17.47176,78.3862
+R1,3,stretch,tertiary,61,,17.47131,78.38678
+R1,5,stretch,tertiary,75,,17.47017,78.38699
+R1,7,stretch,tertiary,82,Khaitalpur Road,17.4679,78.39684
+R1,9,stretch,tertiary,194,Khaitalpur Road,17.4676,78.39832
+R1,11,track,tertiary,817,,17.4667,78.39852
+R1,13,junction,secondary,33,,17.45973,78.3971
+R1,15,stretch,tertiary,210,road no 10b,17.43658,78.41449
+R1,17,stretch,secondary,116,Road No 10,17.4344,78.41539
+R1,19,stretch,secondary,202,Road No 10,17.42733,78.41609
+R1,21,junction,secondary,48,Road No 1,17.42479,78.41388
+R1,23,track,tertiary,551,Road Number 60,17.4275,78.40953
+R1,24,track,secondary,835,Road Number 52,17.42776,78.40567
+R1,25,track,tertiary,1007,Road Number 70,17.42657,78.40062
+R1,26,track,secondary,727,Narne Road,17.41841,78.39872
+R1,28,junction,primary,44,Old Bombay Road,17.41689,78.39113
+R1,30,junction,primary,33,Old Bombay Highway,17.41685,78.39067
+R1,32,stretch,tertiary,230,Lanco Hills Rd,17.40766,78.38227
+R1,34,junction,tertiary,27,Lanco Hills Rd,17.40733,78.37967
+R1,36,junction,tertiary,14,Lanco hills road,17.41291,78.37658
+R1,38,stretch,secondary,125,,17.41496,78.36811
+R1,39,stretch,tertiary,82,,17.41394,78.36764
+R1,40,stretch,secondary,121,,17.41322,78.36776
+R1,42,junction,secondary,11,Khajaguda Nanakramguda road,17.41783,78.36409
+R1,43,track,tertiary,487,,17.41782,78.36399
+R1,45,track,secondary,707,Khajaguda Nanakramguda road,17.41824,78.35949
+R1,47,junction,secondary,36,Nanakramguda road,17.4196,78.35333
+R1,49,junction,secondary,5,Nanakramguda road,17.4208,78.34936
+R1,51,track,secondary,1918,ISB Road,17.42474,78.33999
+R1,52,track,tertiary,406,Pullela Gopichand Road,17.43945,78.34855
+R1,53,track,secondary,795,ISB Road,17.43945,78.34855
+R1,54,stretch,primary,81,Old Bombay Road,17.44509,78.35282
+R1,55,track,secondary,497,DLF road,17.44556,78.35223
+R1,57,track,secondary,465,DLF road,17.4487,78.35762
+R1,59,track,primary,506,Gachibowli - Miyapur Highway,17.45093,78.36354
+R1,60,track,secondary,1159,Masjid Banda Road,17.45546,78.36379
+R1,62,track,secondary,531,Masjid Banda Road,17.46163,78.35187
+R1,63,stretch,tertiary,166,Gouthami Enclave,17.46343,78.34723
+R1,65,junction,tertiary,5,Seshadri Marg,17.4698,78.35844
+R1,67,junction,tertiary,35,Seshadri Marg,17.46971,78.36105
+R1,69,stretch,primary,108,Gachibowli - Miyapur Highway,17.46394,78.36724
+R1,70,track,tertiary,678,,17.4649,78.36741
+R1,72,stretch,tertiary,104,Hitex Road,17.46789,78.37565
+R1,74,stretch,tertiary,275,,17.46594,78.37722
+R1,76,track,tertiary,567,Hitec - Kukatpally Main Road,17.4677,78.38529
+R2,2,stretch,secondary,328,Bhagyanagar Hills Road,17.50262,78.38895
+R2,3,junction,tertiary,57,,17.50281,78.39203
+R2,5,stretch,tertiary,277,Jal Vayu Vihar Road,17.4993,78.39719
+R2,7,junction,tertiary,49,Jal Vayu Vihar Road,17.49928,78.39979
+R2,9,junction,tertiary,12,HMT Sathavahana Nagar Access Road,17.49841,78.40184
+R2,11,junction,secondary,57,NTR Nagar Road,17.49547,78.40545
+R2,13,junction,tertiary,16,Vivekananda Nagar Road,17.49575,78.41268
+R2,15,junction,tertiary,48,Vivekananda Nagar Road,17.49583,78.41283
+R2,17,junction,tertiary,44,,17.49401,78.41288
+R2,19,junction,tertiary,45,Ramalayam Road,17.49362,78.41459
+R2,21,junction,tertiary,10,Prashanti Nagar Industrial Road,17.4818,78.42716
+R2,23,stretch,tertiary,170,Prashanti Nagar Industrial Road,17.47569,78.42671
+R2,24,stretch,primary,339,Moosapet Y Junction - Balanagar Road,17.47423,78.42631
+R2,25,junction,trunk,14,Kukkatpally Main Road - Mumbai Highway,17.47567,78.42355
+R2,26,track,primary,586,Balanagar - Moosapet Y Junction Road,17.47558,78.42364
+R2,28,stretch,tertiary,102,,17.46235,78.43949
+R2,30,stretch,secondary,87,FatehNagar-BalaNagar Road,17.46187,78.44936
+R2,32,junction,secondary,24,FatehNagar-BalaNagar Road,17.46297,78.44928
+R2,34,junction,secondary,21,,17.46319,78.44936
+R2,36,junction,tertiary,39,,17.46175,78.45034
+R2,38,junction,secondary,51,,17.45866,78.45008
+R2,40,stretch,tertiary,313,,17.44869,78.45212
+R2,42,stretch,tertiary,199,BK Guda Road,17.44251,78.44594
+R2,44,stretch,secondary,386,Satyam Theatre road,17.43689,78.44513
+R2,46,junction,tertiary,12,law college road,17.43325,78.43966
+R2,48,stretch,tertiary,156,,17.42632,78.43303
+R2,49,stretch,primary,76,Road No 3,17.42499,78.43349
+R2,51,stretch,tertiary,342,Banjara Hills Road Number 14,17.42225,78.431
+R2,53,junction,secondary,27,Road No 12,17.41164,78.43542
+R2,55,junction,tertiary,52,,17.40906,78.4338
+R2,57,stretch,tertiary,109,,17.40912,78.42436
+R2,59,stretch,tertiary,194,,17.39939,78.41607
+R2,61,junction,tertiary,11,,17.39325,78.41739
+R2,63,junction,tertiary,44,,17.39176,78.41703
+R2,65,track,tertiary,1547,,17.38462,78.40334
+R2,66,stretch,primary,95,,17.37519,78.39635
+R2,68,stretch,primary,97,,17.37548,78.39551
+R2,69,track,tertiary,1535,,17.37528,78.3964
+R2,71,track,tertiary,863,,17.39154,78.40023
+R2,73,stretch,tertiary,95,,17.39239,78.39053
+R2,75,stretch,tertiary,199,Neknampur Road,17.39345,78.37796
+R2,77,stretch,tertiary,206,,17.3956,78.36272
+R2,79,junction,secondary,42,Service Road,17.40035,78.35315
+R2,81,stretch,secondary,112,Kanchi Gachibowli Road,17.41326,78.29674
+R2,83,stretch,secondary,270,Kanchi Gachibowli Road,17.41415,78.29589
+R2,85,stretch,secondary,397,Kanchi Gachibowli Road,17.42778,78.2968
+R2,87,stretch,tertiary,108,,17.43232,78.30947
+R2,89,junction,secondary,32,Kanchi Gachibowli Road,17.43896,78.30217
+R2,90,junction,tertiary,13,,17.43875,78.30196
+R2,91,junction,secondary,18,Kanchi Gachibowli Road,17.43883,78.30187
+R2,92,junction,tertiary,27,,17.43894,78.302
+R2,94,stretch,secondary,326,Kanchi Gachibowli Road,17.44196,78.305
+R2,96,stretch,tertiary,70,tellapur road,17.44666,78.30627
+R2,97,junction,secondary,21,Kanchi Gachibowli Road,17.44627,78.30679
+R2,98,stretch,tertiary,75,,17.4464,78.30694
+R2,100,stretch,secondary,184,Kanchi Gachibowli Road,17.44982,78.31013
+R2,102,junction,secondary,49,Nallagandla Road,17.45092,78.31117
+R2,104,stretch,secondary,246,Nallagandla Road,17.45124,78.31085
+R2,106,stretch,secondary,323,Nallagandla Road,17.45396,78.30602
+R2,108,junction,secondary,27,Nallagandla Road,17.473,78.30918
+R2,110,stretch,secondary,94,Nallagandla Road,17.47275,78.30928
+R2,112,track,tertiary,500,,17.47948,78.31102
+R2,113,stretch,primary,94,Nallagandla Road,17.47986,78.31526
+R2,115,stretch,primary,201,Old Bombay Road,17.47791,78.32014
+R2,116,junction,secondary,11,Old Bombay Road,17.47953,78.31997
+R2,118,junction,tertiary,40,,17.48744,78.33129
+R2,120,junction,tertiary,16,,17.48872,78.33544
+R2,122,track,secondary,778,Manjira Pipeline Road,17.49091,78.33688
+R2,123,stretch,tertiary,329,,17.4895,78.34406
+R2,125,stretch,trunk,125,Allwyn - Gangaram Road Mumbai Highway,17.49513,78.3413
+R2,127,stretch,trunk,125,Allwyn - Gangaram Road Mumbai Highway,17.49505,78.34013
+R2,129,junction,tertiary,13,,17.49231,78.34457
+R2,131,junction,tertiary,54,,17.49056,78.34841
+R2,133,junction,secondary,27,Manjeera Pipeline Road,17.48825,78.34973
+R2,135,junction,secondary,48,Manjeera Pipeline Road,17.48811,78.34994
+R2,136,stretch,tertiary,208,Nanne Estate Road,17.48792,78.35035
+R2,138,junction,secondary,32,Manjeera Pipeline Road,17.48623,78.3546
+R2,139,stretch,tertiary,234,Prakash Nagar Colony,17.48613,78.35489
+R2,140,junction,primary,53,Gachibowli - Miyapur Road,17.48808,78.35556
+R2,142,stretch,primary,310,Gachibowli - Miyapur Road Mumbai Highway,17.49202,78.35301
+R2,143,stretch,trunk,241,Miyapur - Allwyn Cross Road Mumbai Highway,17.49416,78.35117
+R2,144,stretch,tertiary,240,Cine Town Lane,17.49469,78.35338
+R2,146,track,tertiary,604,Cine Town Lane,17.49731,78.35502
+R2,148,stretch,primary,62,Bollaram Road,17.49728,78.36162
+R2,149,stretch,trunk,79,Miyapur - Allwyn Cross Road Mumbai Highway,17.49672,78.36157
+R2,151,track,primary,425,Bollaram Road,17.49942,78.36203
+R2,153,stretch,primary,303,Bollaram Road,17.50323,78.36206
+R2,154,stretch,secondary,242,High Tension Line Road,17.50592,78.36243
+R2,156,junction,tertiary,33,Mayuri Nagar,17.5107,78.36696
+R2,158,junction,tertiary,23,,17.51386,78.3729
+R2,160,junction,secondary,13,High Tension Line Road,17.50643,78.38317
+R2,162,junction,primary,39,Nizampet Road,17.50134,78.38898
+R2,164,stretch,primary,106,Nizampet Road,17.50169,78.38894
+R2,165,junction,secondary,31,,17.50261,78.38866
