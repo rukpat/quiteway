@@ -1,21 +1,23 @@
 # Quietways: A back-street cycling grid for Cyberabad
-## Routes and Replication kit
 
-**Winner, Cyberabad Moves Innovation Challenge**, held 26-28 November 2026 at T-Hub, Cyberabad.
+## Winner, Cyberabad Moves Innovation Challenge, held 26-28 November 2026 at T-Hub, Cyberabad.
 
 Team Third Lane Riders (Rukesh Patel, Bhaskar Jayaraman, Dr B Janardhan Reddy). 
 
 [Entry to the Cyberabad Moves Citizens Innovation Challenge 2026.](https://cyberabadmoves.in/innovation-challenge/).
 
-
 Interactive website: https://quiteway.netlify.app/
+
+## Routes and Replication kit
 
 **Status: desk-study proposal.** Routes come from OpenStreetMap data and a cost model. They have not been physically surveyed.
 
 ![Cyberabad Quietways: four corridors and two rings meeting at Raidurg Metro / T-Hub](images/quietways_routes.png)
 
-## Watch the video
+## Watch the 2 mins video
 [![Watch the Cyberabad Quietways video on YouTube](https://img.youtube.com/vi/AX0ZwD6Kfss/hqdefault.jpg)](https://youtu.be/AX0ZwD6Kfss)
+
+
 
 ## What is here
 | Path | What it is |
