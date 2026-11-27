@@ -1,9 +1,16 @@
 # Cyberabad Quietways: routes and replication kit
 
 Team Third Lane Riders (Rukesh Patel, Bhaskar Jayaraman, Dr B Janardhan Reddy). Entry to the Cyberabad Moves Citizens Innovation Challenge 2026.
-Winner, Cyberabad Moves Innovation Challenge (26-28 Nov 2026, T-Hub). Interactive map: https://quiteway.netlify.app/
+**Winner, Cyberabad Moves Innovation Challenge**, held 26-28 November 2026 at T-Hub, Cyberabad. Programme: [Cyberabad Moves Innovation Challenge](https://cyberabadmoves.in/innovation-challenge/).
 
-**Status: desk-study proposal.** Routes come from OpenStreetMap data and a cost model. They have not been surveyed. Check every route on the ground before riding; link locations are indicative.
+Interactive map: https://quiteway.netlify.app/
+
+**Status: desk-study proposal.** Routes come from OpenStreetMap data and a cost model. They have not been physically surveyed.
+
+![Cyberabad Quietways: four corridors and two rings meeting at Raidurg Metro / T-Hub](images/quietways_routes.png)
+
+## Watch the video
+[![Watch the Cyberabad Quietways video on YouTube](https://img.youtube.com/vi/AX0ZwD6Kfss/hqdefault.jpg)](https://youtu.be/AX0ZwD6Kfss)
 
 ## What is here
 | Path | What it is |
@@ -17,6 +24,7 @@ Winner, Cyberabad Moves Innovation Challenge (26-28 Nov 2026, T-Hub). Interactiv
 | `parameters/quietways_parameters.json` | every input: hub, 8 end points, cost weights, filters, ring settings, fix thresholds |
 | `work/` | the Python scripts |
 | `data/roads.geojson` | the exact OpenStreetMap extract used (18 Nov 2026, bbox 17.36-17.56 N, 78.28-78.46 E), converted to GeoJSON |
+| `images/quietways_routes.png` | the route map used above (OpenStreetMap basemap, routes drawn by us) |
 | `LICENSE`, `LICENSE-CODE`, `LICENSE-RESULTS` | licences (see the end of this file) |
 
 All coordinates are WGS84, `[lon, lat]` in JSON/GeoJSON, `lat`/`lon` attributes in GPX.
@@ -54,7 +62,7 @@ Expected: corridors total 87.6 km (A 16.3, B 24.1, C 20.8, D 26.4 km) with 97 li
 5. Island = a group of quiet streets that join each other, separated from the rest by main roads.
 
 ## Limits
-The cost weights and the eight end points are our choices; different choices give different routes. Service and campus roads are not in the data. Rings are indicative and share links with corridors. Fix types come from link length only and are not designs or costs.
+Check every route on the ground before riding; link locations are indicative. The cost weights and the eight end points are our choices; different choices give different routes. Service and campus roads are not in the data. Rings are indicative and share links with corridors. Fix types come from link length only and are not designs or costs.
 
 ## Licences
 - **Code** (`work/`): MIT, see `LICENSE-CODE`.
